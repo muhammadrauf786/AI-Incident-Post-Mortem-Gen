@@ -1,0 +1,19 @@
+{
+  "name": "ai-postmortem-gen",
+  "version": "1.0.0",
+  "description": "AI Incident Post-Mortem Gen",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/generator.test.js"
+  },
+  "dependencies": {
+    "@slack/web-api": "^6.10.0",
+    "dotenv": "^16.3.1",
+    "fs-extra": "^11.2.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
